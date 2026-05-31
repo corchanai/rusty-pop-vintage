@@ -78,7 +78,15 @@ const INITIAL_PRODUCTS = [
   }
 ];
 
-function SafeComicImage({ src, alt, fallbackEmoji, className, containerColor = 'bg-[#111111]' }) {
+interface SafeComicImageProps {
+  src: string;
+  alt: string;
+  fallbackEmoji: string;
+  className?: string;
+  containerColor?: string;
+}
+
+function SafeComicImage({ src, alt, fallbackEmoji, className = '', containerColor = 'bg-[#111111]' }: SafeComicImageProps) {
   const [isError, setIsError] = useState(false);
 
   useEffect(() => {
