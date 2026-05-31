@@ -1,0 +1,14 @@
+ここに以下の画像をドラッグ＆ドロップして配置してください：
+
+・hero.png
+・SELECT.png
+・QUALITY.png
+・1 OF 1.png
+・COORDINATE.png
+・ABOUT.png
+・Denim Jacket.png
+・Vintage College Sweat.png
+・Military Field Jacket.png
+・Work Chambray Shirt.png
+・Used Leather Boots.png
+・Retro Baseball Cap.png
